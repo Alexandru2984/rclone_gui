@@ -22,7 +22,7 @@ gtk = { package = "gtk4", version = "0.9", features = ["v4_12"] }
 adw = { package = "libadwaita", version = "0.7", features = ["v1_5"] }
 glib = "0.20"
 # Internationalization via the system gettext (glibc provides libintl).
-gettext-rs = { version = "0.7", features = ["gettext-system"] }
+gettext-rs = { version = "0.9", features = ["gettext-system"] }
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 
